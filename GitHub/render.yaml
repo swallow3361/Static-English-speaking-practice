@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: echoread-api
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python -u server.py"
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: TTS_PROVIDER
+        value: auto
+      - key: TENCENT_SECRET_ID
+        sync: false
+      - key: TENCENT_SECRET_KEY
+        sync: false
+      - key: TENCENT_REGION
+        value: ap-guangzhou
+      - key: TENCENT_VOICE_UK
+        value: "501008"
+      - key: TENCENT_VOICE_US
+        value: "101050"
+      - key: CORS_ALLOW_ORIGIN
+        value: "*"
+      - key: ONLINE_DICTIONARY
+        value: "1"
+      - key: CACHE_MAX_MB
+        value: "512"

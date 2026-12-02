@@ -1,0 +1,848 @@
+{
+  "words": {
+    "quiet": {
+      "phonetics": {
+        "uk": "/ˈkwaɪət/",
+        "us": "/ˈkwaɪət/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "安静的；轻声的；平静的"
+        },
+        {
+          "pos": "n.",
+          "def": "宁静；安静"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep quiet",
+          "zh": "保持安静"
+        },
+        {
+          "en": "a quiet place",
+          "zh": "一个安静的地方"
+        },
+        {
+          "en": "peace and quiet",
+          "zh": "安宁与清静"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The quiet power of small habits is easy to underestimate.",
+          "zh": "小习惯那种安静的力量，很容易被低估。"
+        },
+        {
+          "en": "She found a quiet corner of the library to read.",
+          "zh": "她在图书馆里找了一个安静的角落读书。"
+        }
+      ]
+    },
+    "power": {
+      "phonetics": {
+        "uk": "/ˈpaʊə(r)/",
+        "us": "/ˈpaʊər/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "力量；能力；权力；电力"
+        },
+        {
+          "pos": "v.",
+          "def": "驱动；为……提供动力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the power of habit",
+          "zh": "习惯的力量"
+        },
+        {
+          "en": "in power",
+          "zh": "执政；掌权"
+        },
+        {
+          "en": "power through",
+          "zh": "咬牙坚持完成"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Knowledge is power, but only when it is put into practice.",
+          "zh": "知识就是力量，但前提是把它付诸实践。"
+        }
+      ]
+    },
+    "habit": {
+      "phonetics": {
+        "uk": "/ˈhæbɪt/",
+        "us": "/ˈhæbɪt/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "习惯；习性；惯常行为"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "form a habit",
+          "zh": "养成习惯"
+        },
+        {
+          "en": "break a habit",
+          "zh": "戒掉习惯"
+        },
+        {
+          "en": "out of habit",
+          "zh": "出于习惯"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A single page read each night may seem insignificant, yet it becomes a habit.",
+          "zh": "每晚读一页看似微不足道，却会慢慢成为一种习惯。"
+        },
+        {
+          "en": "Old habits are hard to break.",
+          "zh": "旧习惯很难戒掉。"
+        }
+      ]
+    },
+    "underestimate": {
+      "phonetics": {
+        "uk": "/ˌʌndərˈestɪmeɪt/",
+        "us": "/ˌʌndərˈestɪmeɪt/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "低估；轻视"
+        },
+        {
+          "pos": "n.",
+          "def": "低估"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "underestimate the importance of",
+          "zh": "低估……的重要性"
+        },
+        {
+          "en": "never underestimate",
+          "zh": "永远不要低估"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We often underestimate how much a small daily effort can change us.",
+          "zh": "我们常常低估每天一点小努力能带来多大的改变。"
+        }
+      ]
+    },
+    "insignificant": {
+      "phonetics": {
+        "uk": "/ˌɪnsɪɡˈnɪfɪkənt/",
+        "us": "/ˌɪnsɪɡˈnɪfɪkənt/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "微不足道的；不重要的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "seemingly insignificant",
+          "zh": "看似微不足道的"
+        },
+        {
+          "en": "insignificant detail",
+          "zh": "无关紧要的细节"
+        }
+      ],
+      "examples": [
+        {
+          "en": "What looks insignificant today can compound into something remarkable.",
+          "zh": "今天看似微不足道的事，日积月累也能变得了不起。"
+        }
+      ]
+    },
+    "deliberate": {
+      "phonetics": {
+        "uk": "/dɪˈlɪbərət/",
+        "us": "/dɪˈlɪbərət/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "深思熟虑的；故意的；从容的"
+        },
+        {
+          "pos": "v.",
+          "def": "仔细考虑；商议"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deliberate practice",
+          "zh": "刻意练习"
+        },
+        {
+          "en": "a deliberate choice",
+          "zh": "深思熟虑的选择"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ten minutes of deliberate practice can slowly reshape the way we think and speak.",
+          "zh": "十分钟的刻意练习，能慢慢重塑我们思考和表达的方式。"
+        }
+      ]
+    },
+    "practice": {
+      "phonetics": {
+        "uk": "/ˈpræktɪs/",
+        "us": "/ˈpræktɪs/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "练习；实践；惯例；诊所"
+        },
+        {
+          "pos": "v.",
+          "def": "（美式拼写）练习；实践"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put into practice",
+          "zh": "付诸实践"
+        },
+        {
+          "en": "practice makes perfect",
+          "zh": "熟能生巧"
+        },
+        {
+          "en": "daily practice",
+          "zh": "每日练习"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Practice is the bridge between knowing and doing.",
+          "zh": "练习是“知道”与“做到”之间的桥梁。"
+        }
+      ]
+    },
+    "reshape": {
+      "phonetics": {
+        "uk": "/ˌriːˈʃeɪp/",
+        "us": "/ˌriːˈʃeɪp/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "重塑；改造；重新塑造"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "reshape the way we think",
+          "zh": "重塑我们的思维方式"
+        },
+        {
+          "en": "reshape an industry",
+          "zh": "重塑一个行业"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Small, consistent actions reshape us more than occasional bursts of effort.",
+          "zh": "持续的小行动比偶尔的爆发更能重塑我们。"
+        }
+      ]
+    },
+    "consistency": {
+      "phonetics": {
+        "uk": "/kənˈsɪstənsi/",
+        "us": "/kənˈsɪstənsi/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一致性；连贯性；坚持不懈"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "consistency is key",
+          "zh": "坚持是关键"
+        },
+        {
+          "en": "with consistency",
+          "zh": "持续地；始终如一地"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The secret is not intensity, but consistency.",
+          "zh": "秘诀不在于强度，而在于坚持。"
+        }
+      ]
+    },
+    "intensity": {
+      "phonetics": {
+        "uk": "/ɪnˈtensəti/",
+        "us": "/ɪnˈtensəti/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "强度；强烈；紧张"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "high intensity",
+          "zh": "高强度"
+        },
+        {
+          "en": "the intensity of the emotion",
+          "zh": "情绪的强烈程度"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She trained with such intensity that everyone noticed.",
+          "zh": "她训练得如此投入，所有人都注意到了。"
+        }
+      ]
+    },
+    "curious": {
+      "phonetics": {
+        "uk": "/ˈkjʊəriəs/",
+        "us": "/ˈkjʊriəs/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "好奇的；求知欲强的；奇怪的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "curious about",
+          "zh": "对……感到好奇"
+        },
+        {
+          "en": "stay curious",
+          "zh": "保持好奇"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stay curious, and let time do the rest.",
+          "zh": "保持好奇，剩下的交给时间。"
+        }
+      ]
+    },
+    "serendipity": {
+      "phonetics": {
+        "uk": "/ˌserənˈdɪpəti/",
+        "us": "/ˌserənˈdɪpəti/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "意外发现美好事物的运气；机缘巧合"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pure serendipity",
+          "zh": "纯粹的意外之喜"
+        },
+        {
+          "en": "a moment of serendipity",
+          "zh": "机缘巧合的瞬间"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Finding that little bookshop was pure serendipity.",
+          "zh": "发现那家小书店纯属机缘巧合。"
+        }
+      ]
+    },
+    "library": {
+      "phonetics": {
+        "uk": "/ˈlaɪbrəri/",
+        "us": "/ˈlaɪbreri/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "图书馆；藏书；文库"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "public library",
+          "zh": "公共图书馆"
+        },
+        {
+          "en": "a library of books",
+          "zh": "一座藏书库"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Over a year, one page a night becomes a library.",
+          "zh": "一年下来，每晚一页也能汇成一座图书馆。"
+        }
+      ]
+    },
+    "likewise": {
+      "phonetics": {
+        "uk": "/ˈlaɪkwaɪz/",
+        "us": "/ˈlaɪkwaɪz/"
+      },
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "同样地；也；此外"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "likewise for",
+          "zh": "对……也是如此"
+        },
+        {
+          "en": "and likewise",
+          "zh": "同样地"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Likewise, a few minutes of reading can change your day.",
+          "zh": "同样地，几分钟的阅读也能改变你的一天。"
+        }
+      ]
+    },
+    "single": {
+      "phonetics": {
+        "uk": "/ˈsɪŋɡl/",
+        "us": "/ˈsɪŋɡl/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "单一的；单个的；单身的"
+        },
+        {
+          "pos": "n.",
+          "def": "单程票；单打比赛"
+        },
+        {
+          "pos": "v.",
+          "def": "挑选；选出"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a single page",
+          "zh": "一页"
+        },
+        {
+          "en": "single out",
+          "zh": "挑出；特别指出"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A single page read each night may seem insignificant.",
+          "zh": "每晚读一页，也许看起来微不足道。"
+        }
+      ]
+    },
+    "page": {
+      "phonetics": {
+        "uk": "/peɪdʒ/",
+        "us": "/peɪdʒ/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "页；页面；历史篇章"
+        },
+        {
+          "pos": "v.",
+          "def": "翻阅；（用传呼机）呼叫"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn the page",
+          "zh": "翻页；翻开新篇章"
+        },
+        {
+          "en": "on the same page",
+          "zh": "想法一致"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She turned the page and kept reading.",
+          "zh": "她翻过一页，继续读下去。"
+        }
+      ]
+    },
+    "secret": {
+      "phonetics": {
+        "uk": "/ˈsiːkrət/",
+        "us": "/ˈsiːkrət/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "秘密；秘诀"
+        },
+        {
+          "pos": "adj.",
+          "def": "秘密的；隐秘的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep a secret",
+          "zh": "保守秘密"
+        },
+        {
+          "en": "the secret to success",
+          "zh": "成功的秘诀"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The secret is not intensity, but consistency.",
+          "zh": "秘诀不在于强度，而在于坚持。"
+        }
+      ]
+    },
+    "slowly": {
+      "phonetics": {
+        "uk": "/ˈsləʊli/",
+        "us": "/ˈsloʊli/"
+      },
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "缓慢地；慢慢地"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "slowly but surely",
+          "zh": "缓慢但稳步地"
+        },
+        {
+          "en": "slowly and carefully",
+          "zh": "缓慢而仔细地"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Slowly but surely, the words began to feel familiar.",
+          "zh": "慢慢地，这些词开始变得熟悉起来。"
+        }
+      ]
+    },
+    "start": {
+      "phonetics": {
+        "uk": "/stɑːt/",
+        "us": "/stɑːrt/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "开始；启动；出发"
+        },
+        {
+          "pos": "n.",
+          "def": "开始；起点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "start with",
+          "zh": "从……开始"
+        },
+        {
+          "en": "from the start",
+          "zh": "从一开始"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Start small, stay curious, and let time do the rest.",
+          "zh": "从小处开始，保持好奇，剩下的交给时间。"
+        }
+      ]
+    },
+    "small": {
+      "phonetics": {
+        "uk": "/smɔːl/",
+        "us": "/smɔːl/"
+      },
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "小的；少的；年幼的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "small steps",
+          "zh": "小步"
+        },
+        {
+          "en": "in a small way",
+          "zh": "在小的方面"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Small steps, repeated daily, go a long way.",
+          "zh": "每天重复的小步，能走得很远。"
+        }
+      ]
+    },
+    "time": {
+      "phonetics": {
+        "uk": "/taɪm/",
+        "us": "/taɪm/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "时间；次数；时代"
+        },
+        {
+          "pos": "v.",
+          "def": "为……计时；安排时间"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "over time",
+          "zh": "随着时间的推移"
+        },
+        {
+          "en": "in time",
+          "zh": "及时；最终"
+        },
+        {
+          "en": "time and again",
+          "zh": "一次又一次"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Over time, those small choices become who we are.",
+          "zh": "随着时间推移，那些小选择塑造了我们是谁。"
+        }
+      ]
+    },
+    "change": {
+      "phonetics": {
+        "uk": "/tʃeɪndʒ/",
+        "us": "/tʃeɪndʒ/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "改变；更换；兑换"
+        },
+        {
+          "pos": "n.",
+          "def": "变化；零钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "change your mind",
+          "zh": "改变主意"
+        },
+        {
+          "en": "a change of pace",
+          "zh": "节奏的改变"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A small change in routine can make a big difference.",
+          "zh": "日常习惯的小改变也能带来大不同。"
+        }
+      ]
+    },
+    "read": {
+      "phonetics": {
+        "uk": "/riːd/",
+        "us": "/riːd/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "阅读；朗读；理解"
+        },
+        {
+          "pos": "n.",
+          "def": "阅读；读物"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "read aloud",
+          "zh": "大声朗读"
+        },
+        {
+          "en": "read between the lines",
+          "zh": "体会言外之意"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Read a little every day, and your ear for English will improve.",
+          "zh": "每天读一点，你的英语语感会逐渐提高。"
+        }
+      ]
+    },
+    "word": {
+      "phonetics": {
+        "uk": "/wɜːd/",
+        "us": "/wɜːrd/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "单词；话语；消息"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in other words",
+          "zh": "换句话说"
+        },
+        {
+          "en": "word by word",
+          "zh": "逐字地"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Click any word to see its phonetic spelling and meaning.",
+          "zh": "点击任意单词，即可查看音标和释义。"
+        }
+      ]
+    },
+    "english": {
+      "phonetics": {
+        "uk": "/ˈɪŋɡlɪʃ/",
+        "us": "/ˈɪŋɡlɪʃ/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "英语；英国人"
+        },
+        {
+          "pos": "adj.",
+          "def": "英语的；英国的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spoken English",
+          "zh": "英语口语"
+        },
+        {
+          "en": "English literature",
+          "zh": "英国文学"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Reading English aloud is a simple way to train your ear.",
+          "zh": "大声朗读英语是训练语感的简单方法。"
+        }
+      ]
+    },
+    "listen": {
+      "phonetics": {
+        "uk": "/ˈlɪsn/",
+        "us": "/ˈlɪsn/"
+      },
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "听；倾听；听从"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "listen to",
+          "zh": "听……"
+        },
+        {
+          "en": "listen carefully",
+          "zh": "仔细听"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Listen to the sentence, then repeat it out loud.",
+          "zh": "听一遍句子，然后大声跟读。"
+        }
+      ]
+    },
+    "sentence": {
+      "phonetics": {
+        "uk": "/ˈsentəns/",
+        "us": "/ˈsentəns/"
+      },
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "句子；判决"
+        },
+        {
+          "pos": "v.",
+          "def": "判决；宣判"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a complete sentence",
+          "zh": "一个完整的句子"
+        },
+        {
+          "en": "sentence stress",
+          "zh": "句子重音"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tap a sentence to hear just that sentence.",
+          "zh": "点击一个句子，只听这一句。"
+        }
+      ]
+    }
+  }
+}
